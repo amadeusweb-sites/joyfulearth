@@ -1,6 +1,6 @@
 <?php
-domain::add('movements/joyfulearth', __DIR__, domain::OnlyThis, new domain([
-		'folder' => 'movements/joyfulearth/',
+domain::add('movements/joy', __DIR__, domain::OnlyThis, new domain([
+		'folder' => 'movements/joy/',
 		'heading' => 'JoyfulEarth.org',
 		'local' => 'http://localhost/movements/joyfulearth/%subfol%/%site%/',
 		'live' => 'https://joy.amadeusweb.in/%subfol%/%site%/',
