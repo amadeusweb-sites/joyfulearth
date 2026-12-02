@@ -6,7 +6,6 @@ iconName	JNO [Joyism]
 footer-message	[todo: footer]
 siteMenuName	JNO Home
 sections	future-fridays, people, whois
-local-url	http://localhost/joyfulearth/www/
-live-url	https://joyfulearth.org/www/
-showIn	networks
+local-url	http://localhost/movements/joy/www/
+live-url	https://joy.amadeusweb.in/www/
 year	2019

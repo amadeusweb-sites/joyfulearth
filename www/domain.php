@@ -1,18 +1,18 @@
 <?php
-domain::add('joyfulearth', __DIR__, domain::OnlyThis, new domain([
-		'folder' => 'joyfulearth/',
+domain::add('movements/joyfulearth', __DIR__, domain::OnlyThis, new domain([
+		'folder' => 'movements/joyfulearth/',
 		'heading' => 'JoyfulEarth.org',
-		'local' => 'http://localhost/joyfulearth/%subfol%/%site%/',
-		'live' => 'https://%site%.joyfulearth.org/',
-		'local-base' => 'http://localhost/joyfulearth/%subfol%/',
-		'live-base' => 'https://%subfol%.joyfulearth.org/',
+		'local' => 'http://localhost/movements/joyfulearth/%subfol%/%site%/',
+		'live' => 'https://joy.amadeusweb.in/%subfol%/%site%/',
+		'local-base' => 'http://localhost/movements/joyfulearth/%subfol%/',
+		'live-base' => 'https://joy.amadeusweb.in/%subfol%/',
 	],
 	['%folder%www', '%folder%movements/joyism', '%folder%places/india'],
 	[
-		'places',
 		'movements',
 		/*TODO: support multiple - like aztras/business
 		'people',
 		*/
+		'places',
 	],
 ));
